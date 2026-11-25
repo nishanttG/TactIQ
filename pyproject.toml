@@ -1,0 +1,96 @@
+[project]
+name = "tactiq"
+version = "0.1.0"
+description = "Football scouting assistant with checked numbers and grounded narrative"
+readme = "README.md"
+authors = [
+    { name = "Nishant Ghimire", email = "ghimirenishant2060@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "diskcache>=5.6.3",
+    "fastapi>=0.163.1",
+    "fastembed>=0.9.1",
+    "httpx>=0.28.1",
+    "langchain-core>=1.7.4",
+    "langchain-google-genai>=4.4.2",
+    "langchain-groq>=1.1.3",
+    "langfuse>=5.2.0",
+    "langgraph>=1.2.19",
+    "lxml>=4.9.4",
+    "pandas>=2.3.3",
+    "pyarrow>=26.0.0",
+    "pydantic>=2.14.2",
+    "pydantic-settings>=2.16.2",
+    "pyyaml>=6.0.3",
+    "rank-bm25>=0.2.2",
+    "rapidfuzz>=3.14.6",
+    "scipy>=1.18.1",
+    "setuptools>=84.2.1",
+    "soccerdata>=1.8.7",
+    "streamlit>=1.67.0",
+    "tabulate>=0.10.0",
+    "trafilatura>=1.9.0",
+    "typer>=0.27.3",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+tactiq = "tactiq.cli:app"
+tactiq-ingest = "tactiq.ingest.cli:app"
+tactiq-features = "tactiq.analytics.cli:app"
+tactiq-eval = "tactiq.evaluation.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pandas-stubs>=3.1.0.261029",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.3",
+    "types-pyyaml>=6.0.12.20261103",
+    "types-tabulate>=0.10.0.20261006",
+]
+
+# --- Tooling -----------------------------------------------------------------
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "eval"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes
+    "I",        # isort
+    "B",        # bugbear
+    "UP",       # pyupgrade
+    "SIM",      # simplify
+    "BLE",      # no blind `except Exception`
+    "E722",     # no bare `except`
+    "PTH",      # pathlib over os.path
+    "RUF",
+]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["soccerdata.*", "pyarrow.*", "scipy.*", "lxml.*", "diskcache.*", "trafilatura.*", "rank_bm25.*", "chromadb.*", "fastembed.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers -m 'not live'"
+markers = [
+    "live: hits the network or external APIs; skipped by default (run with -m live)",
+]

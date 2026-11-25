@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "run_id": "20261116-162054",
+    "models": {
+      "roles": {
+        "router": {
+          "primary": {
+            "provider": "groq",
+            "model": "openai/gpt-oss-20b",
+            "reasoning_effort": "low"
+          },
+          "fallback": {
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "reasoning_effort": null
+          }
+        },
+        "writer": {
+          "primary": {
+            "provider": "groq",
+            "model": "openai/gpt-oss-120b",
+            "reasoning_effort": "low"
+          },
+          "fallback": {
+            "provider": "gemini",
+            "model": "gemini-3.8-flash",
+            "reasoning_effort": null
+          }
+        },
+        "judge": {
+          "primary": {
+            "provider": "gemini",
+            "model": "gemini-2.5-flash",
+            "reasoning_effort": null
+          },
+          "fallback": {
+            "provider": "gemini",
+            "model": "gemini-3.8-flash",
+            "reasoning_effort": null
+          }
+        }
+      },
+      "temperature": 0.0,
+      "timeout_s": 60.0,
+      "max_retries": 3,
+      "cache_dir": ".cache/llm"
+    },
+    "ids": [
+      "s02",
+      "s06"
+    ]
+  },
+  "summary": {
+    "questions": 2,
+    "errors": 0,
+    "metrics": {
+      "all": {
+        "entity_correct": [
+          1.0,
+          2
+        ],
+        "facts_match_data": [
+          1.0,
+          2
+        ],
+        "intent_correct": [
+          1.0,
+          2
+        ],
+        "numbers_backed_by_facts": [
+          1.0,
+          2
+        ],
+        "refusal_correct": [
+          1.0,
+          2
+        ],
+        "season_correct": [
+          1.0,
+          2
+        ]
+      },
+      "scout_report": {
+        "entity_correct": [
+          1.0,
+          2
+        ],
+        "facts_match_data": [
+          1.0,
+          2
+        ],
+        "intent_correct": [
+          1.0,
+          2
+        ],
+        "numbers_backed_by_facts": [
+          1.0,
+          2
+        ],
+        "refusal_correct": [
+          1.0,
+          2
+        ],
+        "season_correct": [
+          1.0,
+          2
+        ]
+      },
+      "comparison": {
+        "entity_correct": [
+          null,
+          0
+        ],
+        "facts_match_data": [
+          null,
+          0
+        ],
+        "intent_correct": [
+          null,
+          0
+        ],
+        "numbers_backed_by_facts": [
+          null,
+          0
+        ],
+        "refusal_correct": [
+          null,
+          0
+        ],
+        "season_correct": [
+          null,
+          0
+        ]
+      },
+      "screen": {
+        "entity_correct": [
+          null,
+          0
+        ],
+        "facts_match_data": [
+          null,
+          0
+        ],
+        "intent_correct": [
+          null,
+          0
+        ],
+        "numbers_backed_by_facts": [
+          null,
+          0
+        ],
+        "refusal_correct": [
+          null,
+          0
+        ],
+        "season_correct": [
+          null,
+          0
+        ]
+      },
+      "refusal": {
+        "entity_correct": [
+          null,
+          0
+        ],
+        "facts_match_data": [
+          null,
+          0
+        ],
+        "intent_correct": [
+          null,
+          0
+        ],
+        "numbers_backed_by_facts": [
+          null,
+          0
+        ],
+        "refusal_correct": [
+          null,
+          0
+        ],
+        "season_correct": [
+          null,
+          0
+        ]
+      }
+    },
+    "latency_p50_s": null,
+    "latency_p95_s": null,
+    "latency_sample": 0,
+    "mean_input_tokens": null,
+    "mean_output_tokens": null,
+    "rewrites": 2,
+    "fallback_used": 0
+  },
+  "records": [
+    {
+      "id": "s02",
+      "question": "Scout report for Virgil van Dijk 2024-25",
+      "expected_intent": "scout_report",
+      "seconds": 2.55,
+      "error": null,
+      "llm_calls": [
+        {
+          "role": "router",
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cached": true
+        },
+        {
+          "role": "writer",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cached": true
+        },
+        {
+          "role": "writer",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cached": true
+        }
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "all_cached": true,
+      "writer_calls": 2,
+      "fallback_used": false,
+      "intent": "scout_report",
+      "refusal": null,
+      "headline": "Virgil van Dijk, 2024-25",
+      "players": [
+        [
+          "Virgil van Dijk",
+          "2024-25"
+        ]
+      ],
+      "warnings": [
+        "No indexed articles on this player; playing-style evidence comes from live web search results, which are less reliable and may be undated.",
+        "2 sentence(s) were removed because they stated numbers not backed by the data."
+      ],
+      "notes": [],
+      "trace_id": "8aaebccafa21d7dcca0822c708f03165",
+      "judge_error": "All models failed for role 'judge':\n  gemini/gemini-2.5-flash: GoogleModelNotFoundError: Error calling model 'gemini-2.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}\n  gemini/gemini-3.8-flash: GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "checks": {
+        "refusal_correct": 1.0,
+        "intent_correct": 1.0,
+        "entity_correct": 1.0,
+        "season_correct": 1.0,
+        "numbers_backed_by_facts": 1.0,
+        "facts_match_data": 1.0
+      }
+    },
+    {
+      "id": "s06",
+      "question": "Scout report for Arnaud Kalimuendo",
+      "expected_intent": "scout_report",
+      "seconds": 1.76,
+      "error": null,
+      "llm_calls": [
+        {
+          "role": "router",
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cached": true
+        },
+        {
+          "role": "writer",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cached": true
+        },
+        {
+          "role": "writer",
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "seconds": 0.0,
+          "cached": true
+        }
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "all_cached": true,
+      "writer_calls": 2,
+      "fallback_used": false,
+      "intent": "scout_report",
+      "refusal": null,
+      "headline": "Arnaud Kalimuendo – Average scorer with efficient shooting",
+      "players": [
+        [
+          "Arnaud Kalimuendo",
+          "2025-26"
+        ]
+      ],
+      "warnings": [
+        "Playing-style evidence comes from articles published in 2022-23, not 2025-26; the player's role or club may have changed since."
+      ],
+      "notes": [],
+      "trace_id": "9992ccba043e7308f6465799a57bf3bf",
+      "judge_error": "All models failed for role 'judge':\n  gemini/gemini-2.5-flash: GoogleModelNotFoundError: Error calling model 'gemini-2.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}\n  gemini/gemini-3.8-flash: GoogleRateLimitError: Error calling model 'gemini-3.8-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 15h37m34.863463058s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '56254s'}]}}",
+      "checks": {
+        "refusal_correct": 1.0,
+        "intent_correct": 1.0,
+        "entity_correct": 1.0,
+        "season_correct": 1.0,
+        "numbers_backed_by_facts": 1.0,
+        "facts_match_data": 1.0
+      }
+    }
+  ]
+}

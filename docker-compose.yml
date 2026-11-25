@@ -1,0 +1,31 @@
+# `make up` (or `docker compose up --build`). Needs `make build` first so data/ and db/ exist,
+# and a .env with GROQ_API_KEY (and optionally GOOGLE_API_KEY, LANGFUSE_*, TAVILY_API_KEY).
+services:
+  api:
+    build: .
+    env_file: .env
+    ports: ["8000:8000"]
+    volumes:
+      - ./data:/app/data:ro
+      - ./db:/app/db                # Chroma opens its SQLite file read-write
+      - cache:/app/.cache          # LLM, web and embedding-model caches survive restarts
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      start_period: 30s
+      retries: 5
+
+  ui:
+    build: .
+    command: ["streamlit", "run", "src/tactiq/ui/streamlit_app.py",
+              "--server.port", "8501", "--server.address", "0.0.0.0", "--server.headless", "true"]
+    environment:
+      TACTIQ_API_URL: http://api:8000
+    ports: ["8501:8501"]
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  cache:

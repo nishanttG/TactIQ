@@ -1,0 +1,7 @@
+# Manual club matches (docs/design/01-ingestion.md §6), used when automatic matching fails.
+# Maps an FBref squad name to a Transfermarkt club ID. Applies in every season.
+#
+# overrides:
+#   "Paris S-G": 583
+
+overrides: {}

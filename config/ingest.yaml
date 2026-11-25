@@ -1,0 +1,68 @@
+# Ingestion settings (ADR 007, ADR 012, docs/design/01-ingestion.md).
+# Seasons use TactIQ's canonical "YYYY-YY" form; source modules convert to each source's format.
+
+seasons:
+  - "2020-21"
+  - "2021-22"
+  - "2022-23"
+  - "2023-24"
+  - "2024-25"
+  - "2025-26"
+
+# Canonical league codes with each source's identifier.
+leagues:
+  - code: ENG
+    name: Premier League
+    transfermarkt: GB1
+    fbref: 9
+  - code: ESP
+    name: La Liga
+    transfermarkt: ES1
+    fbref: 12
+  - code: GER
+    name: Bundesliga
+    transfermarkt: L1
+    fbref: 20
+  - code: ITA
+    name: Serie A
+    transfermarkt: IT1
+    fbref: 11
+  - code: FRA
+    name: Ligue 1
+    transfermarkt: FR1
+    fbref: 13
+
+# v1 uses only sources reachable from the build machine (ADR 012, revision 2026-11-03).
+sources:
+  transfermarkt:
+    enabled: true
+  fbref:
+    # FBref blocks programs, so its Big 5 "players" pages are saved from a browser into
+    # data/raw/fbref_manual/ (one file per table per season). Only tables with populated values
+    # are used (docs/design/00-data-spike.md §4); `defense` adds nothing beyond `misc`, and
+    # `passing` contributes assists only.
+    enabled: true
+    tables: [keeper, shooting, passing, misc]
+  wikidata:
+    # FBref ID <-> Transfermarkt ID pairs for player matching (ADR 011).
+    enabled: true
+  understat:
+    # Timed out from the build machine.
+    enabled: false
+  espn:
+    # Backup only: FBref covers the same stats plus 2020-21.
+    enabled: false
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  features: data/features
+  reports: data/reports
+  chroma: db/chroma
+
+quality:
+  # Players above this many minutes in a club-season count toward the match-rate gate (ADR 011).
+  min_minutes_for_gate: 900
+  min_match_rate: 0.98
+  # Matched players whose FBref birth year equals their Transfermarkt birth-date year.
+  min_birth_year_agreement: 0.99

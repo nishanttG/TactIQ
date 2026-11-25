@@ -1,0 +1,1564 @@
+{
+  "run_id": "20261117-050757",
+  "players": 38,
+  "k": 5,
+  "summary": {
+    "random order (baseline)": {
+      "hit@5": 1.0,
+      "precision@5": 0.5,
+      "mrr@10": 0.718
+    },
+    "bm25": {
+      "hit@5": 1.0,
+      "precision@5": 0.589,
+      "mrr@10": 0.849
+    },
+    "dense": {
+      "hit@5": 0.947,
+      "precision@5": 0.668,
+      "mrr@10": 0.904
+    },
+    "dense, wider fetch (4x)": {
+      "hit@5": 0.947,
+      "precision@5": 0.668,
+      "mrr@10": 0.904
+    },
+    "hybrid (rrf)": {
+      "hit@5": 1.0,
+      "precision@5": 0.7,
+      "mrr@10": 0.956
+    },
+    "hybrid + rerank (used)": {
+      "hit@5": 1.0,
+      "precision@5": 0.674,
+      "mrr@10": 0.956
+    },
+    "dense, no player filter": {
+      "hit@5": 1.0,
+      "precision@5": 0.9,
+      "mrr@10": 0.947
+    }
+  },
+  "details": [
+    {
+      "player": "Thiago Silva",
+      "candidates": 6,
+      "relevant": 2,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 0.25
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.3333333333333333
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "player": "Robert Lewandowski",
+      "candidates": 8,
+      "relevant": 2,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Olivier Giroud",
+      "candidates": 9,
+      "relevant": 6,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Granit Xhaka",
+      "candidates": 23,
+      "relevant": 11,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 0.5
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Antoine Griezmann",
+      "candidates": 30,
+      "relevant": 9,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Ross Barkley",
+      "candidates": 7,
+      "relevant": 4,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Mohamed Salah",
+      "candidates": 16,
+      "relevant": 10,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Nick Pope",
+      "candidates": 4,
+      "relevant": 1,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Alejandro Grimaldo",
+      "candidates": 11,
+      "relevant": 5,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.3333333333333333
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.3333333333333333
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.3333333333333333
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "player": "Jamie Vardy",
+      "candidates": 13,
+      "relevant": 6,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.3333333333333333
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.3333333333333333
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 0.5
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 0.5
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Jack Grealish",
+      "candidates": 17,
+      "relevant": 8,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Dele Alli",
+      "candidates": 12,
+      "relevant": 9,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "player": "R\u00faben Dias",
+      "candidates": 15,
+      "relevant": 11,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Manuel Akanji",
+      "candidates": 12,
+      "relevant": 9,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Trent Alexander-Arnold",
+      "candidates": 20,
+      "relevant": 7,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.25
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Christian Pulisic",
+      "candidates": 15,
+      "relevant": 11,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Martin \u00d8degaard",
+      "candidates": 5,
+      "relevant": 2,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Ollie Watkins",
+      "candidates": 11,
+      "relevant": 3,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.25
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 0.5
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Jonathan Burkardt",
+      "candidates": 17,
+      "relevant": 13,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Junya Ito",
+      "candidates": 5,
+      "relevant": 1,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 0.2
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 0.0,
+        "precision@5": 0.0,
+        "mrr@10": 0.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 0.0,
+        "precision@5": 0.0,
+        "mrr@10": 0.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Leon Bailey",
+      "candidates": 15,
+      "relevant": 11,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Nico Schlotterbeck",
+      "candidates": 4,
+      "relevant": 1,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 0.25
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Pau Torres",
+      "candidates": 11,
+      "relevant": 1,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Victor Osimhen",
+      "candidates": 13,
+      "relevant": 6,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Phil Foden",
+      "candidates": 9,
+      "relevant": 6,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Mart\u00edn Zubimendi",
+      "candidates": 9,
+      "relevant": 6,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Curtis Jones",
+      "candidates": 11,
+      "relevant": 7,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Maxence Lacroix",
+      "candidates": 8,
+      "relevant": 5,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Ronald Araujo",
+      "candidates": 6,
+      "relevant": 2,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 0.0,
+        "precision@5": 0.0,
+        "mrr@10": 0.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 0.0,
+        "precision@5": 0.0,
+        "mrr@10": 0.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Lisandro Mart\u00ednez",
+      "candidates": 7,
+      "relevant": 2,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 0.3333333333333333
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Jeremie Frimpong",
+      "candidates": 8,
+      "relevant": 3,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.3333333333333333
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Conor Gallagher",
+      "candidates": 9,
+      "relevant": 5,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Nicol\u00f2 Rovella",
+      "candidates": 7,
+      "relevant": 4,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 0.5
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Alexis Mac Allister",
+      "candidates": 5,
+      "relevant": 1,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Jamal Musiala",
+      "candidates": 10,
+      "relevant": 6,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.4,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Gabriel Martinelli",
+      "candidates": 4,
+      "relevant": 1,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 0.5
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.2,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "player": "Iker Bravo",
+      "candidates": 18,
+      "relevant": 12,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 0.5
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 0.5
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "player": "Simone Pafundi",
+      "candidates": 14,
+      "relevant": 9,
+      "random order (baseline)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "bm25": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "dense, wider fetch (4x)": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      },
+      "hybrid (rrf)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "hybrid + rerank (used)": {
+        "hit@5": 1.0,
+        "precision@5": 0.8,
+        "mrr@10": 1.0
+      },
+      "dense, no player filter": {
+        "hit@5": 1.0,
+        "precision@5": 0.6,
+        "mrr@10": 1.0
+      }
+    }
+  ]
+}

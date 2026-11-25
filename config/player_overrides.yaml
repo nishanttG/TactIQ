@@ -1,0 +1,9 @@
+# Manual player matches (ADR 011, docs/design/01-ingestion.md §6). Win over automatic matching.
+# Maps an FBref player ID to a Transfermarkt player ID, with a reason.
+#
+# overrides:
+#   "774cf58b":
+#     transfermarkt: 299400
+#     reason: "Name spelled differently; same birth date and club"
+
+overrides: {}
